@@ -1,0 +1,79 @@
+[
+  {
+    "surah": 1,
+    "ayah": 1,
+    "text_ar": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَـٰنِ ٱلرَّحِيمِ",
+    "text_latin": "Bismillāhir-raḥmānir-raḥīm",
+    "translation": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang"
+  },
+  {
+    "surah": 1,
+    "ayah": 2,
+    "text_ar": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَـٰلَمِينَ",
+    "text_latin": "Al-ḥamdu lillāhi rabbil-'ālamīn",
+    "translation": "Segala puji bagi Allah, Tuhan seluruh alam"
+  },
+  {
+    "surah": 1,
+    "ayah": 3,
+    "text_ar": "ٱلرَّحۡمَـٰنِ ٱلرَّحِيمِ",
+    "text_latin": "Ar-raḥmānir-raḥīm",
+    "translation": "Yang Maha Pengasih, Maha Penyayang"
+  },
+  {
+    "surah": 1,
+    "ayah": 4,
+    "text_ar": "مَـٰلِكِ يَوۡمِ ٱلدِّينِ",
+    "text_latin": "Māliki yawmid-dīn",
+    "translation": "Pemilik hari pembalasan"
+  },
+  {
+    "surah": 1,
+    "ayah": 5,
+    "text_ar": "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ",
+    "text_latin": "Iyyāka na'budu wa-iyyāka nasta'īn",
+    "translation": "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan"
+  },
+  {
+    "surah": 1,
+    "ayah": 6,
+    "text_ar": "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ",
+    "text_latin": "Ihdinaṣ-ṣirāṭal-mustaqīm",
+    "translation": "Tunjukilah kami jalan yang lurus"
+  },
+  {
+    "surah": 1,
+    "ayah": 7,
+    "text_ar": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ",
+    "text_latin": "Ṣirāṭal-ladhīna an'amta 'alayhim ghayril-maghḍūbi 'alayhim wa laḍ-ḍāllīn",
+    "translation": "Yaitu jalan orang-orang yang telah Engkau beri nikmat, bukan jalan mereka yang dimurkai dan bukan pula jalan mereka yang sesat"
+  },
+  {
+    "surah": 112,
+    "ayah": 1,
+    "text_ar": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+    "text_latin": "Qul huwallāhu aḥad",
+    "translation": "Katakanlah (Muhammad), 'Dialah Allah, Yang Maha Esa'"
+  },
+  {
+    "surah": 112,
+    "ayah": 2,
+    "text_ar": "ٱللَّهُ ٱلصَّمَدُ",
+    "text_latin": "Allāhuṣ-ṣamad",
+    "translation": "Allah tempat meminta segala sesuatu"
+  },
+  {
+    "surah": 112,
+    "ayah": 3,
+    "text_ar": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+    "text_latin": "Lam yalid wa lam yūlad",
+    "translation": "Dia tidak beranak dan tidak pula diperanakkan"
+  },
+  {
+    "surah": 112,
+    "ayah": 4,
+    "text_ar": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+    "text_latin": "Wa lam yakul lahū kufuwan aḥad",
+    "translation": "Dan tidak ada sesuatu yang setara dengan Dia"
+  }
+]

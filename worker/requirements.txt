@@ -1,0 +1,15 @@
+# ─── Murotal Worker — Python Dependencies ─────────────────────────────────────
+#
+# Install: pip install -r worker/requirements.txt -r pipeline/requirements.txt
+#
+# The worker uses:
+#   supabase   — Supabase DB + Storage (Python SDK)
+#   redis      — Standard Redis client for Upstash native endpoint
+#   python-dotenv — Load .env in local development
+#
+# The pipeline packages (faster-whisper, pydub, soundfile) are listed in
+# pipeline/requirements.txt and must be installed alongside these.
+
+supabase>=2.3.0
+redis>=5.0.0
+python-dotenv>=1.0.0

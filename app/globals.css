@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+
+  body {
+    @apply bg-surface text-slate-200;
+  }
+
+  /* Arabic text baseline */
+  [lang="ar"], .font-arabic {
+    direction: rtl;
+    font-family: 'Amiri', serif;
+  }
+}

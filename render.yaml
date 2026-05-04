@@ -1,0 +1,50 @@
+# ─── Render Deployment Configuration ─────────────────────────────────────────
+# Defines the Murotal background worker service.
+#
+# Deploy:
+#   1. Push this repo to GitHub
+#   2. Go to render.com → New → Blueprint
+#   3. Connect the repo — Render will detect this file automatically
+#
+# The Next.js frontend is deployed separately on Vercel.
+
+services:
+  - type: worker
+    name: murotal-worker
+    runtime: python
+    # rootDir is relative to the repo root.
+    # Adjust if your project lives in a subdirectory.
+    rootDir: murotal-studio-ai/backend
+    buildCommand: >
+      pip install --upgrade pip &&
+      pip install -r worker/requirements.txt &&
+      pip install -r pipeline/requirements.txt
+    startCommand: python -m worker.main
+    # Free-tier instance — enough for CPU inference with the 'small' model.
+    plan: free
+    autoDeploy: false   # manual deploys to avoid surprising cost spikes
+
+    envVars:
+      # ── Supabase ───────────────────────────────────────────────────────────
+      - key: SUPABASE_URL
+        sync: false       # set manually in Render dashboard
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+
+      # ── Upstash Redis (native protocol) ────────────────────────────────────
+      - key: UPSTASH_REDIS_NATIVE_URL
+        sync: false
+
+      # ── Storage ────────────────────────────────────────────────────────────
+      - key: STORAGE_BUCKET_NAME
+        value: murotal-audio
+
+      # ── Pipeline tuning ────────────────────────────────────────────────────
+      - key: WHISPER_MODEL
+        value: small       # use 'medium' for better accuracy if RAM allows
+      - key: WHISPER_DEVICE
+        value: cpu
+      - key: WHISPER_COMPUTE
+        value: int8        # fastest on CPU
+      - key: PIPELINE_LOG_LEVEL
+        value: INFO

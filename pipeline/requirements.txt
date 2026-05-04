@@ -1,0 +1,22 @@
+# ─── Murotal Studio AI — Python Pipeline ──────────────────────────────────────
+# Install: pip install -r requirements.txt
+#
+# Required:
+#   faster-whisper  — core transcription engine
+#
+# Optional but strongly recommended:
+#   pydub + ffmpeg  — audio preprocessing (resample to 16 kHz mono for better accuracy)
+#                     Install ffmpeg via: brew install ffmpeg / apt install ffmpeg
+#   soundfile       — WAV I/O fallback when pydub is unavailable
+#
+# The pipeline degrades gracefully if optional packages are missing.
+
+# Core transcription
+faster-whisper>=1.0.0
+
+# Audio preprocessing (optional — improves transcription accuracy)
+pydub>=0.25.1
+soundfile>=0.12.1
+
+# Dev / testing
+pytest>=8.0.0
